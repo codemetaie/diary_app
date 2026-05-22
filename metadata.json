@@ -1,0 +1,6 @@
+{
+  "name": "Diary",
+  "description": "A minimal, elegant diary and mood tracker with local journaling, insights, stats, and a realistic side-by-side presentation showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
